@@ -1,0 +1,2 @@
+Hello, this is my secret file.
+This entire content will be encrypted.
