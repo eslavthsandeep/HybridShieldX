@@ -1,0 +1,8 @@
+cryptopp/
+*.exe
+*.dll
+*.zip
+*.lib
+*.o
+*.obj
+*.pdb
